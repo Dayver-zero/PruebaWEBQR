@@ -1,0 +1,77 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-image: url('/Prueva/img/imagne.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 100vh;
+    overflow: hidden;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+  
+  .contenido {
+    text-align: center;
+    padding-top: 15%;
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 60%;
+    margin: 0 auto;
+  }
+  
+  .frase {
+    position: absolute;
+    color: #ffffff;
+    font-size: 1.2rem;
+    animation: flotarDesvanecer 1s ease-in-out forwards;
+    pointer-events: none;
+    white-space: nowrap;
+    text-shadow: 1px 1px 5px #000;
+    
+    padding: 6px 12px;
+    border-radius: 8px;
+    z-index: 9999; /* MUY POR ENCIMA */
+  }
+  
+  .contenedor-central {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    animation: flotarInput 2s ease-in-out infinite;
+    z-index: 1; /* DEBAJO DE LAS FRASES */
+  }
+  
+  
+  @keyframes flotarInput {
+    0% {
+      transform: translate(-50%, -50%) translateY(0px);
+    }
+    50% {
+      transform: translate(-50%, -50%) translateY(-10px);
+    }
+    100% {
+      transform: translate(-50%, -50%) translateY(0px);
+    }
+  }
+  
+  .contenedor-central input {
+    padding: 12px 20px;
+    font-size: 1.2rem;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    background-color: rgba(255, 255, 255, 0.9);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+  }
+  
+  
+  
+ 
+  
+  
+  
+  
+  
